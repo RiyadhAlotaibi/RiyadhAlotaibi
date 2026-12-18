@@ -93,6 +93,17 @@
 
 <table align="center">
   <tr>
+    <td align="center" colspan="2" valign="top">
+      <br/>
+      <a href="https://github.com/RiyadhAlotaibi/RiyadhShop"><b>RiyadhShop</b></a>
+      <br/><br/>
+      Complete open-source e-commerce store.<br/>Stripe checkout, reviews, admin panel, Arabic and English. <a href="https://riyadhalotaibi.github.io/RiyadhShop/">Live demo</a>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/JavaScript-0F1311?style=flat-square&logo=javascript&logoColor=C8F58A"/>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="50%" valign="top">
       <br/>
       <a href="https://github.com/RiyadhAlotaibi/Nawat"><b>Nawat</b></a>

@@ -82,11 +82,13 @@ Today most of my work sits where software, data and AI meet. I design and progra
 
 | Project | Description | Stack |
 |:---|:---|:---:|
-| [**RiyadhAlotaibi**](https://github.com/RiyadhAlotaibi/RiyadhAlotaibi) | My personal bilingual website (Arabic and English). [Docs](./WEBSITE.md) | ![HTML](https://img.shields.io/badge/HTML-0F1311?style=flat-square&logo=html5&logoColor=C8F58A) |
-| [**NumberBookSA**](https://github.com/RiyadhAlotaibi/NumberBookSA) | Phone number lookup tool that returns the registered caller names. | ![Python](https://img.shields.io/badge/Python-0F1311?style=flat-square&logo=python&logoColor=C8F58A) |
-| [**Freeroam_MTASA**](https://github.com/RiyadhAlotaibi/Freeroam_MTASA) | Exclusive freeroam game mode for MTA:SA servers. | ![Lua](https://img.shields.io/badge/Lua-0F1311?style=flat-square&logo=lua&logoColor=C8F58A) |
-| [**Freeroam-FiveM-MTA-SA**](https://github.com/RiyadhAlotaibi/Freeroam-FiveM-MTA-SA) | Team-based freeroam with a brand new custom design. | ![Lua](https://img.shields.io/badge/Lua-0F1311?style=flat-square&logo=lua&logoColor=C8F58A) |
-| [**FiveM-Online-PHP**](https://github.com/RiyadhAlotaibi/FiveM-Online-PHP) | Fetches FiveM server player IDs and linked Discord accounts without joining. | ![PHP](https://img.shields.io/badge/PHP-0F1311?style=flat-square&logo=php&logoColor=C8F58A) |
+| [**Raqib**](https://github.com/RiyadhAlotaibi/Raqib) | Finds personal data in databases, exports and logs, and scores compliance with Saudi PDPL, NCA ECC and PCI DSS. Bilingual dashboard. | ![Python](https://img.shields.io/badge/Python-0F1311?style=flat-square&logo=python&logoColor=C8F58A) |
+| [**Ai-Arena**](https://github.com/RiyadhAlotaibi/Ai-Arena) | Attacker and defender AI agents compete on a simulated network: reinforcement learning, LLM agents and Elo tournaments. | ![Python](https://img.shields.io/badge/Python-0F1311?style=flat-square&logo=python&logoColor=C8F58A) |
+| [**Sentinel**](https://github.com/RiyadhAlotaibi/Sentinel) | Threat detection for Linux, Windows and web logs with MITRE ATT&CK rules and anomaly detection. | ![Python](https://img.shields.io/badge/Python-0F1311?style=flat-square&logo=python&logoColor=C8F58A) |
+| [**MTA-Freeroam-FiveM-UI**](https://github.com/RiyadhAlotaibi/MTA-Freeroam-FiveM-UI) | Freeroam panel for MTA:SA servers with a FiveM-style interface and Arabic fonts. | ![Lua](https://img.shields.io/badge/Lua-0F1311?style=flat-square&logo=lua&logoColor=C8F58A) |
+| [**MTA-Freeroam-Menu**](https://github.com/RiyadhAlotaibi/MTA-Freeroam-Menu) | Freeroam menu for MTA:SA built with an in-game HTML interface. | ![Lua](https://img.shields.io/badge/Lua-0F1311?style=flat-square&logo=lua&logoColor=C8F58A) |
+| [**FiveM-Player-Viewer**](https://github.com/RiyadhAlotaibi/FiveM-Player-Viewer) | Shows the players online on a FiveM server with their linked Discord accounts. | ![PHP](https://img.shields.io/badge/PHP-0F1311?style=flat-square&logo=php&logoColor=C8F58A) |
+| [**RiyadhAlotaibi**](https://github.com/RiyadhAlotaibi/RiyadhAlotaibi) | This profile and my bilingual personal website. [Docs](./WEBSITE.md) | ![HTML](https://img.shields.io/badge/HTML-0F1311?style=flat-square&logo=html5&logoColor=C8F58A) |
 
 <br/>
 

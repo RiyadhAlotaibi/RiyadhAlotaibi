@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1311,55:1B3A26,100:22C9A0&height=220&section=header&text=Riyadh%20Alotaibi&fontSize=54&fontColor=C8F58A&fontAlignY=36&desc=IT%20Expert%2C%20AI%20Specialist%2C%20Database%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Riyadh Alotaibi"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1311,55:1B3A26,100:22C9A0&height=220&section=header&text=Riyadh%20Alotaibi&fontSize=54&fontColor=C8F58A&fontAlignY=36&desc=IT%20Expert%20%20%7C%20%20Brand%20%26%20Ad%20Designer%20%20%7C%20%20Web%20%26%20Software%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Riyadh Alotaibi"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1400&color=C8F58A&center=true&vCenter=true&width=640&lines=Building+software+from+Assembly+to+the+web;Integrating+AI+into+real+products;Designing+databases+that+scale;Crafting+brands+people+remember" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1400&color=C8F58A&center=true&vCenter=true&width=640&lines=From+Assembly+to+the+web;LLM+engines+and+database+engines;Security+tools+that+protect+real+systems;Brands+and+ads+people+remember" alt="Typing intro"/>
 </p>
 
 <p align="center">
@@ -17,63 +17,95 @@
 
 ## About Me
 
-I'm Riyadh, an IT specialist based in Riyadh, Saudi Arabia. I work across the whole stack: low-level code in Assembly and C++, desktop and backend tools in C# and Python, game server scripting in Lua, and modern websites in JavaScript, HTML and CSS.
-
-Today most of my work sits where software, data and AI meet. I design and program databases, build AI-powered features into real products, and run my own company, where I also lead brand identity and advertising design.
+IT expert, brand and ad designer, and web and software developer from Riyadh. I build everything from inference engines and databases to security tools, websites and brands.
 
 <br/>
 
-## Core Expertise
+## What I Do
 
 <table>
   <tr>
-    <td width="25%" valign="top">
-      <img src="https://img.shields.io/badge/IT-0F1311?style=for-the-badge&logo=windowsterminal&logoColor=C8F58A"/>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/IT%20Expert-0F1311?style=for-the-badge&logo=serverfault&logoColor=C8F58A"/>
       <br/><br/>
       Systems and infrastructure<br/>
-      Troubleshooting and support<br/>
-      Security best practices
+      Cybersecurity and threat detection<br/>
+      Data protection and compliance
     </td>
-    <td width="25%" valign="top">
-      <img src="https://img.shields.io/badge/AI-0F1311?style=for-the-badge&logo=openaigym&logoColor=C8F58A"/>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/Brand%20%26%20Ad%20Designer-0F1311?style=for-the-badge&logo=behance&logoColor=C8F58A"/>
       <br/><br/>
-      AI integration in products<br/>
-      Prompt engineering<br/>
-      Workflow automation
+      Brand identity and logos<br/>
+      Advertising and social media design<br/>
+      UI and web design
     </td>
-    <td width="25%" valign="top">
-      <img src="https://img.shields.io/badge/Databases-0F1311?style=for-the-badge&logo=databricks&logoColor=C8F58A"/>
+    <td width="33%" valign="top">
+      <img src="https://img.shields.io/badge/Web%20%26%20Software%20Developer-0F1311?style=for-the-badge&logo=gnubash&logoColor=C8F58A"/>
       <br/><br/>
-      Schema design and modeling<br/>
-      Administration and tuning<br/>
-      SQL and database programming
-    </td>
-    <td width="25%" valign="top">
-      <img src="https://img.shields.io/badge/Design-0F1311?style=for-the-badge&logo=adobecreativecloud&logoColor=C8F58A"/>
-      <br/><br/>
-      Brand identity<br/>
-      Advertising design<br/>
-      Web and UI design
+      Systems software and engines<br/>
+      Websites and web apps<br/>
+      AI features and automation
     </td>
   </tr>
 </table>
 
 <br/>
 
-## Languages
+## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,py,js,lua,html,css,git,github&theme=dark" alt="Languages and tools"/>
+  <img src="https://skillicons.dev/icons?i=cpp,c,rust,py,js,ruby,cs,lua,php,html,css,mysql,postgres,sqlite,mongodb,redis,git,github,githubactions,cmake,linux,windows,vscode,md,ps,ai&perline=13&theme=dark" alt="Tech stack"/>
 </p>
 
+**Languages**
+
 <p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-0F1311?style=for-the-badge&logo=cplusplus&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/C-0F1311?style=for-the-badge&logo=c&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Rust-0F1311?style=for-the-badge&logo=rust&logoColor=C8F58A"/>
   <img src="https://img.shields.io/badge/Assembly-0F1311?style=for-the-badge&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Visual%20Basic-0F1311?style=for-the-badge&logoColor=C8F58A"/>
   <img src="https://img.shields.io/badge/C%23-0F1311?style=for-the-badge&logo=dotnet&logoColor=C8F58A"/>
-  <img src="https://img.shields.io/badge/C++-0F1311?style=for-the-badge&logo=cplusplus&logoColor=C8F58A"/>
   <img src="https://img.shields.io/badge/Python-0F1311?style=for-the-badge&logo=python&logoColor=C8F58A"/>
   <img src="https://img.shields.io/badge/JavaScript-0F1311?style=for-the-badge&logo=javascript&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Ruby-0F1311?style=for-the-badge&logo=ruby&logoColor=C8F58A"/>
   <img src="https://img.shields.io/badge/Lua-0F1311?style=for-the-badge&logo=lua&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/PHP-0F1311?style=for-the-badge&logo=php&logoColor=C8F58A"/>
   <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-0F1311?style=for-the-badge&logo=html5&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/SQL-0F1311?style=for-the-badge&logoColor=C8F58A"/>
+</p>
+
+**Databases**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MySQL-0F1311?style=for-the-badge&logo=mysql&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-0F1311?style=for-the-badge&logo=postgresql&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/SQLite-0F1311?style=for-the-badge&logo=sqlite&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/SQL%20Server-0F1311?style=for-the-badge&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Oracle-0F1311?style=for-the-badge&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/MariaDB-0F1311?style=for-the-badge&logo=mariadb&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/MongoDB-0F1311?style=for-the-badge&logo=mongodb&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Redis-0F1311?style=for-the-badge&logo=redis&logoColor=C8F58A"/>
+</p>
+
+**AI**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20AI-0F1311?style=for-the-badge&logo=claude&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/ChatGPT-0F1311?style=for-the-badge&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/OpenCode-0F1311?style=for-the-badge&logo=opencode&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-0F1311?style=for-the-badge&logo=huggingface&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/NumPy-0F1311?style=for-the-badge&logo=numpy&logoColor=C8F58A"/>
+</p>
+
+**Tools**
+
+<p align="center">
+  <img src="https://img.shields.io/badge/README-0F1311?style=for-the-badge&logo=markdown&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Git-0F1311?style=for-the-badge&logo=git&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-0F1311?style=for-the-badge&logo=githubactions&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/CMake-0F1311?style=for-the-badge&logo=cmake&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Linux-0F1311?style=for-the-badge&logo=linux&logoColor=C8F58A"/>
 </p>
 
 <br/>
@@ -97,11 +129,10 @@ Today most of my work sits where software, data and AI meet. I design and progra
 
 ## Services
 
-- IT consulting and technical support
-- AI solutions and automation
-- Database design, administration and programming
-- Website and software development
+- IT consulting, security and compliance
 - Brand identity and advertising design
+- Websites, software and database development
+- AI solutions and automation
 
 <br/>
 

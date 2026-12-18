@@ -1,98 +1,98 @@
-# موقع رياض العطاوي | Riyadh Alatawi
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1311,55:1B3A26,100:22C9A0&height=210&section=header&text=Riyadh%20Alotaibi&fontSize=52&fontColor=C8F58A&fontAlignY=36&desc=Code%20%C2%B7%20AI%20%C2%B7%20Data%20%C2%B7%20Design&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Riyadh Alotaibi"/>
+</p>
 
-## هيكل المشروع
+<p align="center">
+  <a href="https://github.com/RiyadhAlotaibi">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=C8F58A&center=true&vCenter=true&width=620&lines=IT+Expert+%F0%9F%9B%A1%EF%B8%8F;AI+Specialist+%F0%9F%A4%96;Database+Engineer+%F0%9F%97%84%EF%B8%8F;Software+%26+Web+Developer+%F0%9F%92%BB;Brand+%26+Ad+Designer+%F0%9F%8E%A8" alt="Typing SVG"/>
+  </a>
+</p>
 
-```text
-Riyadh/
-├── README.md
-├── index.html
-├── en/
-│   └── index.html
-├── Style/
-│   ├── Ryo.css
-│   └── business-card.css
-├── JS/
-│   ├── Ryo.js
-│   └── business-card.js
-├── Assets/
-│   ├── CV/
-│   │   ├── Arabic.pdf
-│   │   └── English.pdf
-│   ├── Images/
-│   └── vendor/
-│       └── fontawesome/
-├── Fonts/
-└── Vid/
-    └── 1.mp4 ... 12.mp4
+<p align="center">
+  <img src="https://img.shields.io/badge/📍_Riyadh,_Saudi_Arabia-0F1311?style=for-the-badge&labelColor=0F1311&color=1B3A26"/>
+  <img src="https://img.shields.io/badge/🏢_Riyadh_Private_Company-0F1311?style=for-the-badge&labelColor=0F1311&color=1B3A26"/>
+  <a href="https://www.linkedin.com/in/RiyadhAlotaibi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=RiyadhAlotaibi&style=for-the-badge&color=C8F58A&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
+
+---
+
+## `> whoami`
+
+```python
+class RiyadhAlotaibi:
+    location  = "Riyadh, Saudi Arabia 🇸🇦"
+    company   = "Riyadh Private Company"
+    roles     = ["IT Expert", "AI Specialist", "Database Engineer",
+                 "Software & Web Developer", "Brand & Ad Designer"]
+
+    languages = ["Assembly", "C#", "C++", "Python", "JavaScript", "Lua", "HTML / CSS"]
+    ai        = ["AI integration", "Prompt engineering", "Workflow automation"]
+    databases = ["Design", "Administration", "Programming"]
+
+    def motto(self) -> str:
+        return "From idea to launch — من الفكرة إلى الإطلاق"
 ```
 
-| الملف أو المجلد | وظيفته |
-| --- | --- |
-| `index.html` | الصفحة العربية ومحتواها وروابطها |
-| `en/index.html` | الصفحة الإنجليزية ومحتواها وروابطها |
-| `Style/Ryo.css` | ألوان الموقع وخطوطه وتخطيطه وتنسيق أقسامه |
-| `Style/business-card.css` | مظهر بطاقة الأعمال وتأثيرها ثلاثي الأبعاد |
-| `JS/Ryo.js` | التنقل، وتكبير الصور، وGitHub، والفيديوهات، والإحصاءات، ونموذج التواصل |
-| `JS/business-card.js` | التحكم في دوران بطاقة الأعمال وتبديل وجهيها |
-| `Assets/Images/` | الشعار وتصاميم الخدمات والشهادات وصور البطاقة ومعاينات السيرة |
-| `Assets/CV/` | ملفات السيرة الذاتية بالعربية والإنجليزية |
-| `Assets/vendor/fontawesome/` | ملفات أيقونات Font Awesome وترخيصها |
-| `Fonts/` | الخطوط المحلية المستخدمة في التصميم |
-| `Vid/` | نسخ محلية من المقاطع؛ العرض الحالي يستخدم الروابط الخارجية |
+<p dir="rtl" align="right">
+  👋 أهلاً، أنا <b>رياض العطاوي</b> — خبير تقنية معلومات من الرياض. أبني البرمجيات والمواقع، وأدمج الذكاء الاصطناعي في الحلول، وأصمم قواعد البيانات وأديرها وأبرمجها، وأصمم الهويات والإعلانات. من مستوى العتاد بلغة Assembly إلى واجهات الويب.
+</p>
 
-## التشغيل محليًا
+---
 
-استخدم متصفحًا حديثًا مع تفعيل JavaScript. للمعاينة السريعة، افتح `index.html` مباشرة. إرسال النموذج معطّل في الكود عند فتح الصفحة عبر `file://`؛ لتجربته شغّل الموقع عبر HTTP مع اتصال بالإنترنت.
+## ⚡ Tech stack
 
-إذا كان Python 3 مثبتًا، افتح الطرفية داخل مجلد المشروع وشغّل:
+<p align="center">
+  <img src="https://img.shields.io/badge/Assembly-0F1311?style=for-the-badge&logo=gnu&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/C%23-0F1311?style=for-the-badge&logo=dotnet&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/C++-0F1311?style=for-the-badge&logo=cplusplus&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Python-0F1311?style=for-the-badge&logo=python&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/JavaScript-0F1311?style=for-the-badge&logo=javascript&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/Lua-0F1311?style=for-the-badge&logo=lua&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/HTML5-0F1311?style=for-the-badge&logo=html5&logoColor=C8F58A"/>
+  <img src="https://img.shields.io/badge/CSS3-0F1311?style=for-the-badge&logo=css&logoColor=C8F58A"/>
+</p>
 
-```powershell
-python -m http.server 8000 --bind 127.0.0.1
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,cpp,py,js,lua,html,css&theme=dark" alt="Skill icons"/>
+</p>
+
+| 🤖 Artificial intelligence | 🗄️ Databases | 🛡️ IT |
+|:---|:---|:---|
+| AI expertise & integration | Database design & modeling | Systems & infrastructure |
+| Prompt engineering | Administration & optimization | Troubleshooting & support |
+| Automation with AI | Database programming (SQL) | Security best practices |
+
+---
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+|:---|:---|:---:|
+| [**RiyadhAlotaibi**](https://github.com/RiyadhAlotaibi/RiyadhAlotaibi) | Personal bilingual website · موقعي الشخصي بالعربي والإنجليزي ([docs](./WEBSITE.md)) | ![HTML](https://img.shields.io/badge/-HTML-0F1311?logo=html5&logoColor=C8F58A) |
+| [**NumberBookSA**](https://github.com/RiyadhAlotaibi/NumberBookSA) | Phone number lookup · بحث عن الأرقام وإخراج الأسماء | ![Python](https://img.shields.io/badge/-Python-0F1311?logo=python&logoColor=C8F58A) |
+| [**Freeroam_MTASA**](https://github.com/RiyadhAlotaibi/Freeroam_MTASA) | Exclusive MTA:SA freeroam · فري روم حصري | ![Lua](https://img.shields.io/badge/-Lua-0F1311?logo=lua&logoColor=C8F58A) |
+| [**Freeroam-FiveM-MTA-SA**](https://github.com/RiyadhAlotaibi/Freeroam-FiveM-MTA-SA) | Team-root freeroam, new design · تصميم حصري وجديد | ![Lua](https://img.shields.io/badge/-Lua-0F1311?logo=lua&logoColor=C8F58A) |
+| [**FiveM-Online-PHP**](https://github.com/RiyadhAlotaibi/FiveM-Online-PHP) | FiveM server player lookup · تجيب ايديات السيرفر | ![PHP](https://img.shields.io/badge/-PHP-0F1311?logo=php&logoColor=C8F58A) |
+
+---
+
+## 🧩 What I do · خدماتي
+
+```diff
++ IT consulting & technical support          + استشارات ودعم تقنية المعلومات
++ AI solutions & automation                  + حلول الذكاء الاصطناعي والأتمتة
++ Database design & programming              + تصميم وبرمجة قواعد البيانات
++ Websites & software development            + تطوير المواقع والبرمجيات
++ Brand identity & ad design                 + تصميم الهويات والإعلانات
 ```
 
-ثم افتح:
+---
 
-- العربية: <http://127.0.0.1:8000/>
-- الإنجليزية: <http://127.0.0.1:8000/en/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/RiyadhAlotaibi/"><img src="https://img.shields.io/badge/Let's_build_something-C8F58A?style=for-the-badge&logo=linkedin&logoColor=0F1311&labelColor=C8F58A"/></a>
+</p>
 
-على Windows، يمكن استخدام `py` بدل `python` إذا كان Python Launcher متاحًا. أوقف الخادم بالضغط على `Ctrl+C`.
-
-الصور والخطوط والأيقونات مضمنة في المشروع. يحتاج تشغيل مقاطع Top4Top وتحديث مشاريع GitHub وإرسال النموذج وفتح روابط التواصل الخارجية إلى الإنترنت.
-
-## تعديل المحتوى
-
-### النصوص واللغات
-
-عدّل المحتوى العربي في `index.html` والإنجليزي في `en/index.html`. كل لغة لها ملف مستقل؛ تحديث إحداهما لا يترجم الأخرى تلقائيًا. نصوص رسائل الواجهة، مثل حالة الإرسال وأخطاء الإدخال، موجودة داخل `<template id="ui-copy">` في كل صفحة.
-
-### الألوان والخطوط
-
-متغيرات الألوان موجودة في بداية `Style/Ryo.css` داخل `:root`، وتعريفات الخطوط تحت `@font-face`. ضع أي خطوط بديلة في `Fonts/` وحدّث مساراتها في CSS.
-
-### الخدمات والصور وبطاقة الأعمال
-
-- عدّل بطاقات `.service-card` داخل قسم `#services` في الصفحتين، مع تحديث النصوص والصور وروابط واتساب والنصوص البديلة.
-- صور الخدمات موجودة في `Assets/Images/` بالأسماء `service-01.webp` إلى `service-08.webp`.
-- وجها بطاقة الأعمال المستخدمان في الصفحتين هما `business-card-front.svg` و`business-card-back.svg` داخل المجلد نفسه.
-
-### مشاريع GitHub
-
-لتغيير الحساب، حدّث اسم المستخدم في رابط الطلب داخل الدالة `loadGithub()` في `JS/Ryo.js`، وعدّل قائمة `GITHUB_FALLBACK` وروابط الحساب في الصفحتين. الطلب الحالي يقرأ المستودعات العامة دون رمز وصول؛ عند فشل الطلب، بما في ذلك بلوغ حد الطلبات، يعرض الموقع القائمة الاحتياطية.
-
-### مقاطع الفيديو
-
-حدّث المصفوفة `AI_VIDEO_URLS` في `JS/Ryo.js` بروابط MP4 المباشرة وترتيبها المطلوب. يستخدم المعرض حاليًا 10 روابط من Top4Top، وتُنشأ أزرار التنقل والعداد من القائمة تلقائيًا. عند تغيير أول رابط، حدّث أيضًا الرابط الافتراضي للعنصر `#ai-video-link` في الصفحتين.
-
-يعتمد تشغيل المقاطع على توفر روابط مركز الرفع والسماح بعرضها داخل الموقع. مجلد `Vid/` غير مطلوب لتشغيل المعرض الحالي أو نشره.
-
-### السيرة الذاتية
-
-استبدل `Assets/CV/Arabic.pdf` و`Assets/CV/English.pdf`، وحدّث صور المعاينة `cv-ar-preview.png` و`cv-en-preview.png` في `Assets/Images/`. إذا غيّرت أسماء الملفات، عدّل روابط الفتح والتنزيل ومسارات المعاينات في الصفحتين.
-
-### بيانات التواصل والنموذج
-
-- حدّث روابط واتساب وGitHub وLinkedIn في النسختين، بما فيها روابط الاستفسار داخل بطاقات الخدمات.
-- عنوان الاستقبال الحالي هو `RiadAlruqi@gmail.com`. لتغييره، حدّث `action` للنموذج في الصفحتين ورابط طلب `fetch` الخاص بـ FormSubmit في `JS/Ryo.js`.
-- يجمع النموذج الاسم والبريد والموضوع والرسالة، مع رقم جوال اختياري، ويرسلها إلى خدمة FormSubmit الخارجية. نجاح الإرسال يعتمد على استجابة الخدمة وإعداد عنوان الاستقبال لديها.
-
-## النشر
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C9A0,45:1B3A26,100:0F1311&height=120&section=footer" width="100%"/>
+</p>

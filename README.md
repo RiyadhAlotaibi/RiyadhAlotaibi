@@ -82,6 +82,9 @@ Today most of my work sits where software, data and AI meet. I design and progra
 
 | Project | Description | Stack |
 |:---|:---|:---:|
+| [**Nawat**](https://github.com/RiyadhAlotaibi/Nawat) | LLM inference engine written from scratch: runs Llama and Qwen models on the CPU with AVX2 and 4-bit quantization, Arabic ready. | ![C++](https://img.shields.io/badge/C%2B%2B-0F1311?style=flat-square&logo=cplusplus&logoColor=C8F58A) |
+| [**SmartBase**](https://github.com/RiyadhAlotaibi/SmartBase) | Self-tuning database engine in C: B+trees, crash-safe journal, SQL, and an advisor that builds indexes by itself. | ![C](https://img.shields.io/badge/C-0F1311?style=flat-square&logo=c&logoColor=C8F58A) |
+| [**Hisn**](https://github.com/RiyadhAlotaibi/Hisn) | Ransomware early warning in Rust: canary files, entropy signals, and automatic suspend or kill of the attacking process. | ![Rust](https://img.shields.io/badge/Rust-0F1311?style=flat-square&logo=rust&logoColor=C8F58A) |
 | [**Raqib**](https://github.com/RiyadhAlotaibi/Raqib) | Finds personal data in databases, exports and logs, and scores compliance with Saudi PDPL, NCA ECC and PCI DSS. Bilingual dashboard. | ![Python](https://img.shields.io/badge/Python-0F1311?style=flat-square&logo=python&logoColor=C8F58A) |
 | [**Ai-Arena**](https://github.com/RiyadhAlotaibi/Ai-Arena) | Attacker and defender AI agents compete on a simulated network: reinforcement learning, LLM agents and Elo tournaments. | ![Python](https://img.shields.io/badge/Python-0F1311?style=flat-square&logo=python&logoColor=C8F58A) |
 | [**Sentinel**](https://github.com/RiyadhAlotaibi/Sentinel) | Threat detection for Linux, Windows and web logs with MITRE ATT&CK rules and anomaly detection. | ![Python](https://img.shields.io/badge/Python-0F1311?style=flat-square&logo=python&logoColor=C8F58A) |

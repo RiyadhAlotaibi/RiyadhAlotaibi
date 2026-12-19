@@ -95,6 +95,19 @@
   <tr>
     <td align="center" colspan="2" valign="top">
       <br/>
+      <a href="https://github.com/RiyadhAlotaibi/ClaudeMax"><img src="https://raw.githubusercontent.com/RiyadhAlotaibi/ClaudeMax/main/.claude-plugin/icon.png" width="56" alt="ClaudeMax"/></a>
+      <br/>
+      <a href="https://github.com/RiyadhAlotaibi/ClaudeMax"><b>ClaudeMax</b></a>
+      <br/><br/>
+      The all-in-one skill pack for Claude Code, by Riyadh AI.<br/>20 core skills, 841 playbooks, 116 languages, luxury design, video, fonts and PC care. <a href="https://riyadhalotaibi.github.io/ClaudeMax/">Website</a>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Claude%20Code-0F1311?style=flat-square&logo=claude&logoColor=C8F58A"/> <img src="https://img.shields.io/badge/JavaScript-0F1311?style=flat-square&logo=javascript&logoColor=C8F58A"/> <img src="https://img.shields.io/badge/PowerShell-0F1311?style=flat-square&logo=powershell&logoColor=C8F58A"/>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2" valign="top">
+      <br/>
       <a href="https://github.com/RiyadhAlotaibi/RiyadhShop"><b>RiyadhShop</b></a>
       <br/><br/>
       Complete open-source e-commerce store.<br/>Stripe checkout, reviews, admin panel, Arabic and English. <a href="https://riyadhalotaibi.github.io/RiyadhShop/">Live demo</a>

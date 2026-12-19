@@ -101,7 +101,7 @@
       <br/><br/>
       The all-in-one skill pack for Claude Code, by Riyadh AI.<br/>20 core skills, 841 playbooks, 116 languages, luxury design, video, fonts and PC care. <a href="https://riyadhalotaibi.github.io/ClaudeMax/">Website</a>
       <br/><br/>
-      <img src="https://img.shields.io/badge/Claude%20Code-0F1311?style=flat-square&logo=claude&logoColor=C8F58A"/> <img src="https://img.shields.io/badge/JavaScript-0F1311?style=flat-square&logo=javascript&logoColor=C8F58A"/> <img src="https://img.shields.io/badge/PowerShell-0F1311?style=flat-square&logo=powershell&logoColor=C8F58A"/>
+      <img src="https://img.shields.io/badge/Claude%20Code-0F1311?style=flat-square&logo=claude&logoColor=C8F58A"/> <img src="https://img.shields.io/badge/JavaScript-0F1311?style=flat-square&logo=javascript&logoColor=C8F58A"/> <img src="https://img.shields.io/badge/Node.js-0F1311?style=flat-square&logo=nodedotjs&logoColor=C8F58A"/>
       <br/><br/>
     </td>
   </tr>

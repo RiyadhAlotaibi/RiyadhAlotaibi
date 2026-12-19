@@ -3,319 +3,402 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0A1C28">
-<meta name="description" content="رياض العطاوي، مبرمج ومصمم جرافيك. مشاريع ويب وتصاميم ودعم تقني وتجارب بالذكاء الاصطناعي.">
-<title>رياض العطاوي | برمجة وتصميم ودعم تقني</title>
+<meta name="theme-color" content="#070D10">
+<meta name="description" content="رياض العطاوي — مطوّر تطبيقات ومواقع ومصمم هويات. متاجر قائمة، منتجات اشتراك، ومشاريع مفتوحة المصدر من محركات الذكاء الاصطناعي إلى أدوات الأمن.">
+<meta property="og:title" content="رياض العطاوي | مطوّر ومصمم">
+<meta property="og:description" content="متاجر ومنتجات رقمية ومشاريع مفتوحة المصدر وخدمات تقنية.">
+<meta property="og:image" content="Assets/Images/logo.png">
+<title>رياض العطاوي | مطوّر تطبيقات ومواقع ومصمم هويات</title>
 <link rel="icon" type="image/png" href="Assets/Images/logo.png">
-<link rel="stylesheet" href="Assets/vendor/fontawesome/css/all.min.css">
-<link rel="stylesheet" href="Style/Ryo.css">
 <link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="stylesheet" href="Assets/vendor/fontawesome/css/all.min.css">
 <link rel="stylesheet" href="Style/business-card.css">
+<link rel="stylesheet" href="Style/Ryo.css">
 </head>
-<body>
+<body data-depth="0">
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<div class="ambient" aria-hidden="true"><span class="glow g1"></span><span class="glow g2"></span><span class="noise"></span></div>
 
-
-<header>
-  <div class="container nav">
-    <a class="brand" href="#home" aria-label="الرئيسية">
-      <img class="brand-logo" src="Assets/Images/logo.png" alt="" width="54" height="54">
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="#home" aria-label="رياض العطاوي — الرئيسية">
+      <img src="Assets/Images/logo.png" alt="" width="42" height="42">
       <span><strong>رياض العطاوي</strong><small>RIYADH ALATAWI</small></span>
     </a>
-
-    <nav class="links" id="nav-links" aria-label="القائمة الرئيسية">
-      <a href="#home">الرئيسية</a>
-      <a href="#services">خدماتي</a>
-      <a href="#github-projects">مشاريعي</a>
+    <nav class="nav" id="nav-links" aria-label="القائمة الرئيسية">
+      <a href="#work">أعمالي</a>
+      <a href="#projects">المشاريع</a>
+      <a href="#services">الخدمات</a>
       <a href="#ai-gallery">AI</a>
-      <a href="#technologies">أدواتي</a>
-      <a href="#resume">السيرة</a>
+      <a href="#journey">الخبرة</a>
       <a href="#contact">تواصل</a>
     </nav>
-
     <div class="header-actions">
-      <a class="header-linkedin" href="https://www.linkedin.com/in/RiyadhAlotaibi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn @RiyadhAlotaibi" title="LinkedIn @RiyadhAlotaibi">
-        <i aria-hidden="true" class="fa-brands fa-linkedin-in"></i>
-      </a>
-      <a class="header-github" href="https://github.com/RiyadhAlotaibi/" target="_blank" rel="noopener noreferrer" aria-label="GitHub @RiyadhAlotaibi" title="GitHub @RiyadhAlotaibi">
-        <i aria-hidden="true" class="fa-brands fa-github"></i>
-      </a>
-      <a class="btn" href="https://wa.me/966556840949" target="_blank" rel="noopener noreferrer" aria-label="واتساب">
-        <i aria-hidden="true" class="fa-brands fa-whatsapp"></i><span>واتساب</span>
-      </a>
+      <a class="icon-btn hide-sm" href="https://github.com/RiyadhAlotaibi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+      <a class="icon-btn hide-sm" href="https://www.linkedin.com/in/RiyadhAlotaibi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+      <a class="lang" href="en/index.html" lang="en" hreflang="en" data-lang-switch>EN</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="فتح القائمة"><span></span></button>
     </div>
-
-    <nav class="lang-picker" aria-label="اللغة">
-      <a class="active" href="index.html" lang="ar" hreflang="ar" aria-current="page">عربي</a>
-      <a href="en/index.html" lang="en" hreflang="en">EN</a>
-    </nav>
-
-    <button class="menu-toggle" id="menu-toggle" aria-controls="nav-links" aria-expanded="false" aria-label="فتح القائمة">
-      <span class="menu-fallback" aria-hidden="true">☰</span>
-    </button>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-
+<!-- ============ HERO ============ -->
 <section class="hero" id="home">
-  <div class="container hero-content reveal visible">
-    <span class="hero-flag">برمجة • تصميم • دعم تقني • AI</span>
-    <div class="hero-brand-row">
-      <div class="hero-identity">
-        <img class="hero-logo floaty" src="Assets/Images/logo.png" alt="شعار رياض العطاوي" width="170" height="170" fetchpriority="high">
-        <div class="hero-name">رياض العطاوي</div>
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <span class="status"><span class="dot"></span>متاح لمشاريع جديدة</span>
+      <h1>
+        <span class="line">أبني منتجات رقمية</span>
+        <span class="line grad">من الفكرة إلى الإطلاق</span>
+      </h1>
+      <p class="hero-intro">
+        أنا رياض، مطوّر تطبيقات ومواقع ومصمم هويات. أدير <strong>متجرًا قائمًا</strong> ومنصة اشتراك،
+        وأنشر مشاريع مفتوحة المصدر من <strong>محركات الذكاء الاصطناعي</strong> إلى <strong>أدوات الأمن</strong>،
+        وأقدّم الدعم التقني منذ ٢٠٢٢.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work"><span>شاهد أعمالي</span><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></a>
+        <a class="btn btn-ghost" href="https://wa.me/966556840949" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>راسلني</span></a>
       </div>
-      <div class="business-card-viewer" data-business-card>
-        <div class="business-card-heading"><span>بطاقة الأعمال</span><span aria-hidden="true">360°</span></div>
-        <div class="business-card-stage" tabindex="0" role="group" aria-label="تدوير بطاقة الأعمال" aria-describedby="card-hint">
-          <div class="business-card">
-            <div class="business-card-face business-card-front" data-card-face="front">
-              <img src="Assets/Images/business-card-front.svg" alt="الوجه الأمامي لبطاقة رياض العطاوي: للمشاكل التقنية ومشاكل الحسابات." width="1754" height="720" draggable="false">
-            </div>
-            <div class="business-card-face business-card-back" data-card-face="back" aria-hidden="true">
-              <img src="Assets/Images/business-card-back.svg" alt="الوجه الخلفي: خدمات تقنية، واستعادة الحسابات، ونقل البيانات، ودعم فني عن بُعد. واتساب فقط: 0556840949." width="1754" height="720" draggable="false">
-            </div>
-            <span class="business-card-edge business-card-edge-top" aria-hidden="true"></span>
-            <span class="business-card-edge business-card-edge-bottom" aria-hidden="true"></span>
-            <span class="business-card-edge business-card-edge-left" aria-hidden="true"></span>
-            <span class="business-card-edge business-card-edge-right" aria-hidden="true"></span>
+      <div class="metrics" role="list">
+        <div class="metric" role="listitem"><strong><span data-count="5">5</span><sup>+</sup></strong><span>سنوات عمل حر</span></div>
+        <div class="metric" role="listitem"><strong><span data-count="12">12</span></strong><span>مشروع مفتوح المصدر</span></div>
+        <div class="metric" role="listitem"><strong><span data-count="2">2</span></strong><span>منتج قائم ومدفوع</span></div>
+        <div class="metric" role="listitem"><strong><span data-count="8">8</span></strong><span>خدمات أقدّمها</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="identity-panel">
+        <div class="identity-top">
+          <img src="Assets/Images/logo.png" alt="شعار رياض العطاوي" width="66" height="66" fetchpriority="high">
+          <div>
+            <h2>رياض العطاوي</h2>
+            <p>مطوّر تطبيقات ومواقع • مصمم هويات</p>
           </div>
+          <span class="verified"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>ممارس حر موثّق</span>
         </div>
-        <div class="business-card-controls" role="group" aria-label="بطاقة الأعمال">
-          <button type="button" data-card-view="front" aria-pressed="true">الوجه الأمامي</button>
-          <button type="button" data-card-view="back" aria-pressed="false">الوجه الخلفي</button>
-          <button type="button" data-card-view="reset" aria-label="إعادة ضبط العرض"><span aria-hidden="true">↺</span> إعادة ضبط العرض</button>
+
+        <div class="business-card-viewer" data-business-card>
+          <div class="business-card-heading"><span>بطاقة الأعمال</span><span aria-hidden="true">360°</span></div>
+          <div class="business-card-stage" tabindex="0" role="group" aria-label="تدوير بطاقة الأعمال" aria-describedby="card-hint">
+            <div class="business-card">
+              <div class="business-card-face business-card-front" data-card-face="front">
+                <img src="Assets/Images/business-card-front.svg" alt="الوجه الأمامي لبطاقة رياض العطاوي: للمشاكل التقنية ومشاكل الحسابات." width="1754" height="720" draggable="false">
+              </div>
+              <div class="business-card-face business-card-back" data-card-face="back" aria-hidden="true">
+                <img src="Assets/Images/business-card-back.svg" alt="الوجه الخلفي: خدمات تقنية، واستعادة الحسابات، ونقل البيانات، ودعم فني عن بُعد. واتساب فقط: 0556840949." width="1754" height="720" draggable="false">
+              </div>
+              <span class="business-card-edge business-card-edge-top" aria-hidden="true"></span>
+              <span class="business-card-edge business-card-edge-bottom" aria-hidden="true"></span>
+              <span class="business-card-edge business-card-edge-left" aria-hidden="true"></span>
+              <span class="business-card-edge business-card-edge-right" aria-hidden="true"></span>
+            </div>
+          </div>
+          <div class="business-card-controls" role="group" aria-label="بطاقة الأعمال">
+            <button type="button" data-card-view="front" aria-pressed="true">الأمامي</button>
+            <button type="button" data-card-view="back" aria-pressed="false">الخلفي</button>
+            <button type="button" data-card-view="reset" aria-label="إعادة ضبط العرض"><span aria-hidden="true">↺</span> إعادة</button>
+          </div>
+          <div class="business-card-angle">
+            <label class="visually-hidden" for="card-angle">زاوية الدوران</label>
+            <input id="card-angle" data-card-angle type="range" min="0" max="360" step="1" value="342" aria-describedby="card-hint">
+            <output data-card-degrees for="card-angle">342°</output>
+          </div>
+          <p class="business-card-hint" id="card-hint">اسحب البطاقة لتدويرها، أو استخدم مفاتيح الأسهم.</p>
         </div>
-        <div class="business-card-angle">
-          <label class="visually-hidden" for="card-angle">زاوية الدوران</label>
-          <input id="card-angle" data-card-angle type="range" min="0" max="360" step="1" value="342" aria-describedby="card-hint">
-          <output data-card-degrees for="card-angle">342°</output>
+
+        <div class="identity-foot">
+          <div><b>عفيف</b><small>السعودية</small></div>
+          <div><b>عربي • EN</b><small>لغتان</small></div>
+          <div><b>عن بُعد</b><small>وفي الموقع</small></div>
         </div>
-        <p class="business-card-hint" id="card-hint">اسحب البطاقة لتدويرها، أو استخدم مفاتيح الأسهم.</p>
       </div>
     </div>
-    <h1><span>برمجة وتصميم</span> <span class="accent">ودعم تقني</span></h1>
-    <p class="hero-intro">
-      أنا رياض، مبرمج ومصمم جرافيك. أطور مواقع، وأساعد في
-      <strong>حل مشاكل الجوال والكمبيوتر</strong>، وأستخدم أدوات الذكاء الاصطناعي في بعض أعمالي.
-      هنا تجد مشاريعي وتصاميمي والخدمات التي أقدمها.
-    </p>
-    <div class="hero-actions">
-      <a class="btn" href="#services"><span>خدماتي</span><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></a>
-      <a class="btn" href="#github-projects"><span>GitHub</span><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-      <a class="btn" href="https://www.linkedin.com/in/RiyadhAlotaibi" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+  </div>
 
+  <div class="container">
+    <div class="marquee" aria-label="التقنيات التي أعمل بها">
+      <div class="marquee-track">
+        <span><i class="fa-solid fa-microchip" aria-hidden="true"></i>C++</span>
+        <span><i class="fa-solid fa-c" aria-hidden="true"></i>C</span>
+        <span><i class="fa-brands fa-rust" aria-hidden="true"></i>Rust</span>
+        <span><i class="fa-brands fa-python" aria-hidden="true"></i>Python</span>
+        <span><i class="fa-brands fa-js" aria-hidden="true"></i>JavaScript</span>
+        <span><i class="fa-brands fa-node-js" aria-hidden="true"></i>Node.js</span>
+        <span><i class="fa-brands fa-php" aria-hidden="true"></i>PHP</span>
+        <span><i class="fa-solid fa-moon" aria-hidden="true"></i>Lua</span>
+        <span><i class="fa-solid fa-database" aria-hidden="true"></i>PostgreSQL</span>
+        <span><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>Claude Code</span>
+        <span><i class="fa-brands fa-linux" aria-hidden="true"></i>Linux</span>
+        <span><i class="fa-brands fa-figma" aria-hidden="true"></i>Brand Design</span>
+        <span aria-hidden="true"><i class="fa-solid fa-microchip"></i>C++</span>
+        <span aria-hidden="true"><i class="fa-solid fa-c"></i>C</span>
+        <span aria-hidden="true"><i class="fa-brands fa-rust"></i>Rust</span>
+        <span aria-hidden="true"><i class="fa-brands fa-python"></i>Python</span>
+        <span aria-hidden="true"><i class="fa-brands fa-js"></i>JavaScript</span>
+        <span aria-hidden="true"><i class="fa-brands fa-node-js"></i>Node.js</span>
+        <span aria-hidden="true"><i class="fa-brands fa-php"></i>PHP</span>
+        <span aria-hidden="true"><i class="fa-solid fa-moon"></i>Lua</span>
+        <span aria-hidden="true"><i class="fa-solid fa-database"></i>PostgreSQL</span>
+        <span aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i>Claude Code</span>
+        <span aria-hidden="true"><i class="fa-brands fa-linux"></i>Linux</span>
+        <span aria-hidden="true"><i class="fa-brands fa-figma"></i>Brand Design</span>
+      </div>
     </div>
   </div>
 </section>
 
+<!-- ============ VENTURES ============ -->
+<section class="section" id="work">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker"><span class="num">01</span> Selected Work</span>
+        <h2>أعمال قائمة<br><span class="accent">ومنتجات حيّة</span></h2>
+      </div>
+      <p>ليست نماذج تجريبية فقط: متاجر تبيع ومنصة باشتراك شهري، إلى جانب منتجات مفتوحة المصدر يستخدمها مطوّرون.</p>
+    </div>
 
-<section class="stats-strip" id="site-stats" aria-label="إحصاءات الموقع">
-  <div class="container stats-grid">
-    <a class="stat-card" href="#services"><i aria-hidden="true" class="fa-solid fa-layer-group"></i><strong id="stat-services">—</strong><span>خدمات</span></a>
-    <a class="stat-card" href="#github-projects"><i aria-hidden="true" class="fa-brands fa-github"></i><strong id="stat-projects">—</strong><span> GitHub</span></a>
-    <a class="stat-card" href="#ai-gallery"><i aria-hidden="true" class="fa-solid fa-wand-magic-sparkles"></i><strong id="stat-ai">—</strong><span>AI</span></a>
-    <a class="stat-card" href="#technologies"><i aria-hidden="true" class="fa-solid fa-code"></i><strong id="stat-tech">—</strong><span>التقنيات والأدوات</span></a>
+    <div class="bento">
+      <article class="card venture featured span-7 reveal">
+        <div class="venture-top">
+          <span class="venture-mark"><i class="fa-solid fa-store" aria-hidden="true"></i></span>
+          <span class="pill"><span class="live"></span>متجر قائم • سلة</span>
+        </div>
+        <h3>بصمة انكر</h3>
+        <span class="en-name">Basmat Anker</span>
+        <p>متجر إلكتروني للاتصالات وإكسسوارات الجوال على منصة سلة، مع فرع على أرض الواقع في عفيف. أدير المنتجات والمخزون والطلبات والشحن وتجربة العملاء.</p>
+        <div class="tags"><span class="tag">تجارة إلكترونية</span><span class="tag">سلة</span><span class="tag">إدارة متجر</span></div>
+        <div class="venture-foot">
+          <a class="venture-link stretched" href="https://b-anker.com" target="_blank" rel="noopener noreferrer"><span class="arrow"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>b-anker.com</a>
+        </div>
+      </article>
+
+      <article class="card venture span-5 reveal">
+        <div class="venture-top">
+          <span class="venture-mark teal"><i class="fa-solid fa-wallet" aria-hidden="true"></i></span>
+          <span class="pill"><span class="live"></span>SaaS • اشتراك شهري</span>
+        </div>
+        <h3>محفظة الولاء</h3>
+        <span class="en-name">Wlaa Wallet</span>
+        <p>منصة بطاقات ولاء رقمية للمتاجر تعمل على Apple Wallet وGoogle Wallet، بنظام اشتراك شهري.</p>
+        <div class="tags"><span class="tag">Apple Wallet</span><span class="tag">Google Wallet</span><span class="tag">SaaS</span></div>
+        <div class="venture-foot">
+          <a class="venture-link stretched" href="https://wlaa.store" target="_blank" rel="noopener noreferrer"><span class="arrow"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>wlaa.store</a>
+        </div>
+      </article>
+
+      <article class="card venture span-5 reveal">
+        <div class="venture-top">
+          <span class="venture-mark ghost"><img src="Assets/Images/claudemax.png" alt="" width="56" height="56" loading="lazy"></span>
+          <span class="pill"><i class="fa-brands fa-github" aria-hidden="true"></i>مفتوح المصدر</span>
+        </div>
+        <h3>ClaudeMax</h3>
+        <span class="en-name">Skill pack for Claude Code</span>
+        <p>حزمة مهارات وإضافات شاملة لأداة Claude Code: تصميم فاخر، فيديو، خطوط، وعناية بالكمبيوتر.</p>
+        <div class="stat-row">
+          <div><b>20</b><small>مهارة أساسية</small></div>
+          <div><b>841</b><small>دليل عمل</small></div>
+          <div><b>116</b><small>لغة</small></div>
+        </div>
+        <div class="venture-foot">
+          <a class="venture-link stretched" href="https://riyadhalotaibi.github.io/ClaudeMax/" target="_blank" rel="noopener noreferrer"><span class="arrow"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>ClaudeMax</a>
+        </div>
+      </article>
+
+      <article class="card venture span-7 reveal">
+        <div class="venture-top">
+          <span class="venture-mark ghost"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></span>
+          <span class="pill"><i class="fa-solid fa-play" aria-hidden="true"></i>عرض حي</span>
+        </div>
+        <h3>RiyadhShop</h3>
+        <span class="en-name">Open-source e-commerce</span>
+        <p>متجر إلكتروني متكامل ومفتوح المصدر: تصنيفات، منتجات، تقييمات، دفع عبر Stripe، ولوحة تحكم كاملة، بالعربي والإنجليزي. نموذج جاهز لأعمال تطوير المتاجر.</p>
+        <div class="tags"><span class="tag">JavaScript</span><span class="tag">Stripe</span><span class="tag">لوحة تحكم</span><span class="tag">ثنائي اللغة</span></div>
+        <div class="venture-foot">
+          <a class="venture-link stretched" href="https://riyadhalotaibi.github.io/RiyadhShop/" target="_blank" rel="noopener noreferrer"><span class="arrow"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>Live demo</a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
+<!-- ============ OPEN SOURCE ============ -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker"><span class="num">02</span> Open Source</span>
+        <h2>مشاريع مفتوحة المصدر</h2>
+      </div>
+      <p>من الصفر وبدون اختصارات: محرك استدلال للنماذج اللغوية، قاعدة بيانات، وأدوات أمن تحمي أنظمة حقيقية.</p>
+    </div>
 
+    <div class="filters reveal" role="group" aria-label="تصفية المشاريع">
+      <button class="filter" type="button" data-filter="all" aria-pressed="true">الكل</button>
+      <button class="filter" type="button" data-filter="systems" aria-pressed="false">أنظمة ومحركات</button>
+      <button class="filter" type="button" data-filter="security" aria-pressed="false">أمن سيبراني</button>
+      <button class="filter" type="button" data-filter="ai" aria-pressed="false">ذكاء اصطناعي</button>
+      <button class="filter" type="button" data-filter="games" aria-pressed="false">ألعاب وسيرفرات</button>
+    </div>
+
+    <div class="repo-grid">
+      <article class="card repo reveal" data-cat="systems ai" data-repo="Nawat">
+        <div class="repo-head"><span class="repo-icon"><i class="fa-solid fa-brain" aria-hidden="true"></i></span><span class="repo-stars" hidden><i class="fa-solid fa-star" aria-hidden="true"></i><b>0</b></span></div>
+        <h3><a class="stretched" href="https://github.com/RiyadhAlotaibi/Nawat" target="_blank" rel="noopener noreferrer">Nawat</a></h3>
+        <p>محرك استدلال للنماذج اللغوية مبني من الصفر. يشغّل Llama وQwen على المعالج، وجاهز للعربية.</p>
+        <div class="repo-foot"><span class="lang-dot" style="--c:#f34b7d">C++</span><span class="go"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+      </article>
+      <article class="card repo reveal" data-cat="systems" data-repo="SmartBase">
+        <div class="repo-head"><span class="repo-icon"><i class="fa-solid fa-database" aria-hidden="true"></i></span><span class="repo-stars" hidden><i class="fa-solid fa-star" aria-hidden="true"></i><b>0</b></span></div>
+        <h3><a class="stretched" href="https://github.com/RiyadhAlotaibi/SmartBase" target="_blank" rel="noopener noreferrer">SmartBase</a></h3>
+        <p>محرك قاعدة بيانات يضبط نفسه: أشجار B+، لغة SQL، وفهرسة تلقائية حسب الاستخدام.</p>
+        <div class="repo-foot"><span class="lang-dot" style="--c:#A8B9CC">C</span><span class="go"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+      </article>
+      <article class="card repo reveal" data-cat="security" data-repo="Hisn">
+        <div class="repo-head"><span class="repo-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span><span class="repo-stars" hidden><i class="fa-solid fa-star" aria-hidden="true"></i><b>0</b></span></div>
+        <h3><a class="stretched" href="https://github.com/RiyadhAlotaibi/Hisn" target="_blank" rel="noopener noreferrer">Hisn</a></h3>
+        <p>إنذار مبكر من برامج الفدية: ملفات طُعم تكشف التشفير وتوقف العملية المهاجمة تلقائيًا.</p>
+        <div class="repo-foot"><span class="lang-dot" style="--c:#dea584">Rust</span><span class="go"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+      </article>
+      <article class="card repo reveal" data-cat="security" data-repo="Raqib">
+        <div class="repo-head"><span class="repo-icon"><i class="fa-solid fa-user-shield" aria-hidden="true"></i></span><span class="repo-stars" hidden><i class="fa-solid fa-star" aria-hidden="true"></i><b>0</b></span></div>
+        <h3><a class="stretched" href="https://github.com/RiyadhAlotaibi/Raqib" target="_blank" rel="noopener noreferrer">Raqib</a></h3>
+        <p>اكتشاف البيانات الشخصية والامتثال: نظام حماية البيانات السعودي PDPL وضوابط NCA ECC وPCI DSS.</p>
+        <div class="repo-foot"><span class="lang-dot" style="--c:#3572A5">Python</span><span class="go"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+      </article>
+      <article class="card repo reveal" data-cat="security ai" data-repo="Ai-Arena">
+        <div class="repo-head"><span class="repo-icon"><i class="fa-solid fa-chess-knight" aria-hidden="true"></i></span><span class="repo-stars" hidden><i class="fa-solid fa-star" aria-hidden="true"></i><b>0</b></span></div>
+        <h3><a class="stretched" href="https://github.com/RiyadhAlotaibi/Ai-Arena" target="_blank" rel="noopener noreferrer">Ai-Arena</a></h3>
+        <p>ساحة بين وكيل مهاجم ووكيل مدافع بالذكاء الاصطناعي، بالتعلم المعزز ووكلاء النماذج اللغوية.</p>
+        <div class="repo-foot"><span class="lang-dot" style="--c:#3572A5">Python</span><span class="go"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+      </article>
+      <article class="card repo reveal" data-cat="security" data-repo="Sentinel">
+        <div class="repo-head"><span class="repo-icon"><i class="fa-solid fa-satellite-dish" aria-hidden="true"></i></span><span class="repo-stars" hidden><i class="fa-solid fa-star" aria-hidden="true"></i><b>0</b></span></div>
+        <h3><a class="stretched" href="https://github.com/RiyadhAlotaibi/Sentinel" target="_blank" rel="noopener noreferrer">Sentinel</a></h3>
+        <p>كشف التهديدات في سجلات الأنظمة والويب بقواعد MITRE ATT&amp;CK وكشف السلوك الشاذ.</p>
+        <div class="repo-foot"><span class="lang-dot" style="--c:#3572A5">Python</span><span class="go"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+      </article>
+      <article class="card repo reveal" data-cat="games" data-repo="MTA-Freeroam-FiveM-UI">
+        <div class="repo-head"><span class="repo-icon"><i class="fa-solid fa-gamepad" aria-hidden="true"></i></span><span class="repo-stars" hidden><i class="fa-solid fa-star" aria-hidden="true"></i><b>0</b></span></div>
+        <h3><a class="stretched" href="https://github.com/RiyadhAlotaibi/MTA-Freeroam-FiveM-UI" target="_blank" rel="noopener noreferrer">MTA-Freeroam-FiveM-UI</a></h3>
+        <p>لوحة Freeroam لسيرفرات MTA:SA بواجهة على طراز FiveM وخطوط عربية.</p>
+        <div class="repo-foot"><span class="lang-dot" style="--c:#6c7cff">Lua</span><span class="go"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+      </article>
+      <article class="card repo reveal" data-cat="games" data-repo="MTA-Freeroam-Menu">
+        <div class="repo-head"><span class="repo-icon"><i class="fa-solid fa-bars-staggered" aria-hidden="true"></i></span><span class="repo-stars" hidden><i class="fa-solid fa-star" aria-hidden="true"></i><b>0</b></span></div>
+        <h3><a class="stretched" href="https://github.com/RiyadhAlotaibi/MTA-Freeroam-Menu" target="_blank" rel="noopener noreferrer">MTA-Freeroam-Menu</a></h3>
+        <p>قائمة Freeroam لـ MTA:SA بواجهة HTML داخل اللعبة.</p>
+        <div class="repo-foot"><span class="lang-dot" style="--c:#6c7cff">Lua</span><span class="go"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+      </article>
+      <article class="card repo reveal" data-cat="games" data-repo="FiveM-Player-Viewer">
+        <div class="repo-head"><span class="repo-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></span><span class="repo-stars" hidden><i class="fa-solid fa-star" aria-hidden="true"></i><b>0</b></span></div>
+        <h3><a class="stretched" href="https://github.com/RiyadhAlotaibi/FiveM-Player-Viewer" target="_blank" rel="noopener noreferrer">FiveM-Player-Viewer</a></h3>
+        <p>عرض اللاعبين المتصلين في سيرفر FiveM مع حسابات Discord المرتبطة بهم.</p>
+        <div class="repo-foot"><span class="lang-dot" style="--c:#8892BF">PHP</span><span class="go"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span></div>
+      </article>
+    </div>
+
+    <div class="more-row reveal">
+      <a class="btn btn-ghost" href="https://github.com/RiyadhAlotaibi?tab=repositories" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span>كل المستودعات على GitHub</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
 <section class="section" id="services">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">خدماتي</span>
-      <h2>كيف أقدر أساعدك؟</h2>
-      <p>خدماتي مع نماذج من تصاميمي في مكان واحد. اختر الخدمة وراسلني بتفاصيل طلبك، أو كبّر الصورة لمشاهدة التصميم.</p>
+      <div>
+        <span class="kicker"><span class="num">03</span> Services</span>
+        <h2>كيف أقدر أساعدك؟</h2>
+      </div>
+      <p>اختر الخدمة وراسلني بتفاصيل طلبك، أو كبّر التصميم لتشاهد نموذجًا من أعمالي.</p>
     </div>
     <div class="services-grid">
-      <article class="service-card reveal">
-        <button class="service-media" type="button" aria-label="تكبير تصميم استعادة الحسابات">
-          <img class="service-image" src="Assets/Images/service-01.webp" alt="نموذج تصميم لخدمة استعادة الحسابات" loading="lazy" decoding="async" width="853" height="1280">
-          <span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير التصميم</span>
-        </button>
-        <div class="service-body">
-          <span class="tag">تواصل اجتماعي</span>
-          <h3>استعادة الحسابات</h3>
-          <p>المساعدة في خطوات الاستعادة الرسمية والتحقق من الملكية، ثم تأمين الحساب.</p>
-          <a class="service-contact" href="https://wa.me/966556840949?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA." target="_blank" rel="noopener noreferrer" aria-label="استفسار عن استعادة الحسابات">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span>
-          </a>
-        </div>
+      <article class="card service-card reveal">
+        <button class="service-media" type="button" aria-label="تكبير تصميم برمجة المواقع"><img src="Assets/Images/service-02.webp" alt="نموذج تصميم لخدمة برمجة المواقع" loading="lazy" decoding="async" width="853" height="1280"><span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير</span><span class="service-index">01</span></button>
+        <div class="service-body"><span class="tag">تطوير الويب</span><h3>برمجة المواقع والمتاجر</h3><p>مواقع ومتاجر وواجهات سريعة تعمل على الجوال والكمبيوتر، وتحسين المواقع الحالية.</p><a class="service-contact" href="https://wa.me/966556840949" data-wa="برمجة المواقع والمتاجر" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span></a></div>
       </article>
-      <article class="service-card reveal">
-        <button class="service-media" type="button" aria-label="تكبير تصميم برمجة المواقع">
-          <img class="service-image" src="Assets/Images/service-02.webp" alt="نموذج تصميم لخدمة برمجة المواقع" loading="lazy" decoding="async" width="853" height="1280">
-          <span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير التصميم</span>
-        </button>
-        <div class="service-body">
-          <span class="tag">تطوير الويب</span>
-          <h3>برمجة المواقع</h3>
-          <p>تطوير مواقع وواجهات تعمل على الجوال والكمبيوتر، وتحسين المواقع الحالية.</p>
-          <a class="service-contact" href="https://wa.me/966556840949?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A8%D8%B1%D9%85%D8%AC%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9." target="_blank" rel="noopener noreferrer" aria-label="استفسار عن برمجة المواقع">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span>
-          </a>
-        </div>
+      <article class="card service-card reveal">
+        <button class="service-media" type="button" aria-label="تكبير تصميم الهوية والتصميم الإعلاني"><img src="Assets/Images/service-04.webp" alt="نموذج تصميم لخدمة الهوية والتصميم الإعلاني" loading="lazy" decoding="async" width="720" height="1280"><span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير</span><span class="service-index">02</span></button>
+        <div class="service-body"><span class="tag">تصاميم</span><h3>الهوية والتصميم الإعلاني</h3><p>شعارات وهويات بصرية وبوسترات وبنرات تحمل طابع مشروعك.</p><a class="service-contact" href="https://wa.me/966556840949" data-wa="الهوية والتصميم الإعلاني" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span></a></div>
       </article>
-      <article class="service-card reveal">
-        <button class="service-media" type="button" aria-label="تكبير تصميم استرجاع الملفات">
-          <img class="service-image" src="Assets/Images/service-03.webp" alt="نموذج تصميم لخدمة استرجاع الملفات" loading="lazy" decoding="async" width="720" height="1280">
-          <span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير التصميم</span>
-        </button>
-        <div class="service-body">
-          <span class="tag">صور وملفات</span>
-          <h3>استرجاع الملفات</h3>
-          <p>محاولة استرجاع الصور والملفات من الأجهزة ووسائط التخزين والنسخ الاحتياطية.</p>
-          <a class="service-contact" href="https://wa.me/966556840949?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D8%B3%D8%AA%D8%B1%D8%AC%D8%A7%D8%B9%20%D8%A7%D9%84%D9%85%D9%84%D9%81%D8%A7%D8%AA." target="_blank" rel="noopener noreferrer" aria-label="استفسار عن استرجاع الملفات">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span>
-          </a>
-        </div>
+      <article class="card service-card reveal">
+        <button class="service-media" type="button" aria-label="تكبير تصميم موشن"><img src="Assets/Images/service-06.webp" alt="نموذج تصميم لخدمة تصميم موشن" loading="lazy" decoding="async" width="720" height="1280"><span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير</span><span class="service-index">03</span></button>
+        <div class="service-body"><span class="tag">موشن جرافيك</span><h3>تصميم موشن</h3><p>إعلانات وموشن جرافيك ومحتوى بصري لحسابات التواصل ومشروعك.</p><a class="service-contact" href="https://wa.me/966556840949" data-wa="تصميم موشن" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span></a></div>
       </article>
-      <article class="service-card reveal">
-        <button class="service-media" type="button" aria-label="تكبير تصميم الهوية والتصميم الإعلاني">
-          <img class="service-image" src="Assets/Images/service-04.webp" alt="نموذج تصميم لخدمة الهوية والتصميم الإعلاني" loading="lazy" decoding="async" width="720" height="1280">
-          <span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير التصميم</span>
-        </button>
-        <div class="service-body">
-          <span class="tag">تصاميم</span>
-          <h3>الهوية والتصميم الإعلاني</h3>
-          <p>تصميم شعارات وهويات بصرية وبوسترات وبنرات تحمل طابع مشروعك.</p>
-          <a class="service-contact" href="https://wa.me/966556840949?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A." target="_blank" rel="noopener noreferrer" aria-label="استفسار عن الهوية والتصميم الإعلاني">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span>
-          </a>
-        </div>
+      <article class="card service-card reveal">
+        <button class="service-media" type="button" aria-label="تكبير تصاميم السوشيال والبطاقات"><img src="Assets/Images/service-07.webp" alt="نموذج تصميم لخدمة تصاميم السوشيال والبطاقات" loading="lazy" decoding="async" width="720" height="1280"><span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير</span><span class="service-index">04</span></button>
+        <div class="service-body"><span class="tag">تواصل اجتماعي</span><h3>تصاميم السوشيال والبطاقات</h3><p>منشورات وعروض تقديمية وبطاقات خدمات ومواد تعريفية لمشروعك.</p><a class="service-contact" href="https://wa.me/966556840949" data-wa="تصاميم السوشيال والبطاقات" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span></a></div>
       </article>
-      <article class="service-card reveal">
-        <button class="service-media" type="button" aria-label="تكبير تصميم الدعم التقني">
-          <img class="service-image" src="Assets/Images/service-05.webp" alt="نموذج تصميم لخدمة الدعم التقني" loading="lazy" decoding="async" width="720" height="1280">
-          <span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير التصميم</span>
-        </button>
-        <div class="service-body">
-          <span class="tag">جوال وكمبيوتر</span>
-          <h3>الدعم التقني</h3>
-          <p>حل مشاكل الجوال والكمبيوتر، تثبيت البرامج، وضبط الإعدادات. يتوفر دعم عن بُعد حسب المشكلة.</p>
-          <a class="service-contact" href="https://wa.me/966556840949?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%AF%D8%B9%D9%85%20%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A." target="_blank" rel="noopener noreferrer" aria-label="استفسار عن الدعم التقني">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span>
-          </a>
-        </div>
+      <article class="card service-card reveal">
+        <button class="service-media" type="button" aria-label="تكبير تصميم الدعم التقني"><img src="Assets/Images/service-05.webp" alt="نموذج تصميم لخدمة الدعم التقني" loading="lazy" decoding="async" width="720" height="1280"><span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير</span><span class="service-index">05</span></button>
+        <div class="service-body"><span class="tag">جوال وكمبيوتر</span><h3>الدعم التقني</h3><p>حل مشاكل الجوال والكمبيوتر، تثبيت البرامج، وضبط الإعدادات، مع دعم عن بُعد حسب المشكلة.</p><a class="service-contact" href="https://wa.me/966556840949" data-wa="الدعم التقني" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span></a></div>
       </article>
-      <article class="service-card reveal">
-        <button class="service-media" type="button" aria-label="تكبير تصميم موشن">
-          <img class="service-image" src="Assets/Images/service-06.webp" alt="نموذج تصميم لخدمة تصميم موشن" loading="lazy" decoding="async" width="720" height="1280">
-          <span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير التصميم</span>
-        </button>
-        <div class="service-body">
-          <span class="tag">موشن جرافيك</span>
-          <h3>تصميم موشن</h3>
-          <p>تصميم إعلانات وموشن جرافيك ومحتوى بصري لحسابات التواصل ومشروعك.</p>
-          <a class="service-contact" href="https://wa.me/966556840949?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D9%85%D9%88%D8%B4%D9%86." target="_blank" rel="noopener noreferrer" aria-label="استفسار عن تصميم موشن">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span>
-          </a>
-        </div>
+      <article class="card service-card reveal">
+        <button class="service-media" type="button" aria-label="تكبير تصميم دعم أجهزة Apple"><img src="Assets/Images/service-08.webp" alt="نموذج تصميم لخدمة دعم أجهزة Apple" loading="lazy" decoding="async" width="720" height="1280"><span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير</span><span class="service-index">06</span></button>
+        <div class="service-body"><span class="tag">iPhone وMac</span><h3>دعم أجهزة Apple</h3><p>إعداد أجهزة iPhone وMac، تحديث الأنظمة، وحل مشاكل البرامج والأداء.</p><a class="service-contact" href="https://wa.me/966556840949" data-wa="دعم أجهزة Apple" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span></a></div>
       </article>
-      <article class="service-card reveal">
-        <button class="service-media" type="button" aria-label="تكبير تصاميم السوشيال والبطاقات">
-          <img class="service-image" src="Assets/Images/service-07.webp" alt="نموذج تصميم لخدمة تصاميم السوشيال والبطاقات" loading="lazy" decoding="async" width="720" height="1280">
-          <span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير التصميم</span>
-        </button>
-        <div class="service-body">
-          <span class="tag">تواصل اجتماعي</span>
-          <h3>تصاميم السوشيال والبطاقات</h3>
-          <p>تصميم منشورات التواصل وعروض تقديمية وبطاقات خدمات ومواد تعريفية لمشروعك.</p>
-          <a class="service-contact" href="https://wa.me/966556840949?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D8%B5%D8%A7%D9%85%D9%8A%D9%85%20%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84%20%D9%88%D8%A7%D9%84%D8%A8%D8%B7%D8%A7%D9%82%D8%A7%D8%AA." target="_blank" rel="noopener noreferrer" aria-label="استفسار عن تصاميم السوشيال والبطاقات">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span>
-          </a>
-        </div>
+      <article class="card service-card reveal">
+        <button class="service-media" type="button" aria-label="تكبير تصميم استعادة الحسابات"><img src="Assets/Images/service-01.webp" alt="نموذج تصميم لخدمة استعادة الحسابات" loading="lazy" decoding="async" width="853" height="1280"><span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير</span><span class="service-index">07</span></button>
+        <div class="service-body"><span class="tag">حسابات</span><h3>استعادة الحسابات وتأمينها</h3><p>المساعدة في خطوات الاستعادة الرسمية والتحقق من الملكية، ثم تأمين الحساب.</p><a class="service-contact" href="https://wa.me/966556840949" data-wa="استعادة الحسابات" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span></a></div>
       </article>
-      <article class="service-card reveal">
-        <button class="service-media" type="button" aria-label="تكبير تصميم دعم أجهزة Apple">
-          <img class="service-image" src="Assets/Images/service-08.webp" alt="نموذج تصميم لخدمة دعم أجهزة Apple" loading="lazy" decoding="async" width="720" height="1280">
-          <span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير التصميم</span>
-        </button>
-        <div class="service-body">
-          <span class="tag">iPhone وMac</span>
-          <h3>دعم أجهزة Apple</h3>
-          <p>إعداد أجهزة iPhone وMac، تحديث الأنظمة، وحل مشاكل البرامج والأداء.</p>
-          <a class="service-contact" href="https://wa.me/966556840949?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%BA%D9%89%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AF%D8%B9%D9%85%20%D8%A3%D8%AC%D9%87%D8%B2%D8%A9%20Apple." target="_blank" rel="noopener noreferrer" aria-label="استفسار عن دعم أجهزة Apple">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span>
-          </a>
-        </div>
+      <article class="card service-card reveal">
+        <button class="service-media" type="button" aria-label="تكبير تصميم استرجاع الملفات"><img src="Assets/Images/service-03.webp" alt="نموذج تصميم لخدمة استرجاع الملفات" loading="lazy" decoding="async" width="720" height="1280"><span class="view-badge"><i class="fa-solid fa-expand" aria-hidden="true"></i> تكبير</span><span class="service-index">08</span></button>
+        <div class="service-body"><span class="tag">صور وملفات</span><h3>استرجاع الملفات</h3><p>محاولة استرجاع الصور والملفات من الأجهزة ووسائط التخزين والنسخ الاحتياطية.</p><a class="service-contact" href="https://wa.me/966556840949" data-wa="استرجاع الملفات" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>استفسر عبر واتساب</span></a></div>
       </article>
     </div>
   </div>
 </section>
 
-
-<section class="section" id="github-projects">
+<!-- ============ AI ============ -->
+<section class="section" id="ai-gallery">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">مشاريعي</span>
-      <h2>GitHub</h2>
-      <p> GitHub - مشاريعي </p>
-    </div>
-    <div class="github-profile">
-      <i aria-hidden="true" class="fa-brands fa-github"></i>
-      <span dir="ltr">@RiyadhAlotaibi</span>
-      <a class="btn ghost" href="https://github.com/RiyadhAlotaibi" target="_blank" rel="noopener noreferrer">
-        <span>GitHub</span><i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i>
-      </a>
-    </div>
-    <div class="github-grid" id="github-list"></div>
-  </div>
-</section>
-
-
-<section class="section ai-section" id="ai-gallery">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">AI</span>
-      <h2>مقاطع بالذكاء الاصطناعي</h2>
-      <p>تجارب في صناعة الفيديو والمحتوى البصري بأدوات الذكاء الاصطناعي.</p>
+      <div>
+        <span class="kicker"><span class="num">04</span> AI Studio</span>
+        <h2>مقاطع بالذكاء الاصطناعي</h2>
+      </div>
+      <p>إعلانات تجارية ومقاطع شخصية صنعتها بأدوات الذكاء الاصطناعي، من الفكرة إلى المونتاج.</p>
     </div>
     <div class="ai-galleries">
-      <div class="ai-gallery-col reveal">
+      <div class="card ai-gallery-col reveal">
         <h3 class="ai-gallery-title"><i aria-hidden="true" class="fa-solid fa-bullhorn"></i>إعلانات تجارية</h3>
         <div class="ai-gallery-shell" data-ai-gallery="commercial" aria-label="إعلانات تجارية">
-          <button class="gallery-arrow ai-prev" type="button" aria-label="المقطع السابق"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i></button>
           <div class="ai-media-stage">
             <div class="ai-player-host"></div>
-            <div class="ai-media-loading" aria-live="polite">
-              <i aria-hidden="true" class="fa-solid fa-circle-notch fa-spin"></i>
-              <span data-video-status>جارٍ تحميل المقطع…</span>
-            </div>
+            <div class="ai-media-loading" aria-live="polite"><i aria-hidden="true" class="fa-solid fa-circle-notch fa-spin"></i><span data-video-status>جارٍ تحميل المقطع…</span></div>
+          </div>
+          <div class="ai-gallery-bar">
+            <button class="gallery-arrow ai-prev" type="button" aria-label="المقطع السابق"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i></button>
+            <div class="gallery-dots" aria-label="اختيار مقطع"></div>
+            <button class="gallery-arrow ai-next" type="button" aria-label="المقطع التالي"><i aria-hidden="true" class="fa-solid fa-chevron-left"></i></button>
           </div>
           <div class="ai-media-tools">
             <span class="ai-slide-index">—</span>
-            <a class="ai-video-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="فتح المقطع في نافذة جديدة">
-              <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i><span>فتح المقطع</span>
-            </a>
-          </div>
-          <button class="gallery-arrow ai-next" type="button" aria-label="المقطع التالي"><i aria-hidden="true" class="fa-solid fa-chevron-left"></i></button>
-          <div class="gallery-controls ai-gallery-controls">
-            <div class="gallery-dots" aria-label="اختيار مقطع"></div>
+            <a class="ai-video-link" href="#" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i><span>فتح المقطع</span></a>
           </div>
         </div>
       </div>
-      <div class="ai-gallery-col reveal">
+      <div class="card ai-gallery-col reveal">
         <h3 class="ai-gallery-title"><i aria-hidden="true" class="fa-solid fa-user"></i>مقاطع شخصية</h3>
         <div class="ai-gallery-shell" data-ai-gallery="personal" aria-label="مقاطع شخصية">
-          <button class="gallery-arrow ai-prev" type="button" aria-label="المقطع السابق"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i></button>
           <div class="ai-media-stage">
             <div class="ai-player-host"></div>
-            <div class="ai-media-loading" aria-live="polite">
-              <i aria-hidden="true" class="fa-solid fa-circle-notch fa-spin"></i>
-              <span data-video-status>جارٍ تحميل المقطع…</span>
-            </div>
+            <div class="ai-media-loading" aria-live="polite"><i aria-hidden="true" class="fa-solid fa-circle-notch fa-spin"></i><span data-video-status>جارٍ تحميل المقطع…</span></div>
+          </div>
+          <div class="ai-gallery-bar">
+            <button class="gallery-arrow ai-prev" type="button" aria-label="المقطع السابق"><i aria-hidden="true" class="fa-solid fa-chevron-right"></i></button>
+            <div class="gallery-dots" aria-label="اختيار مقطع"></div>
+            <button class="gallery-arrow ai-next" type="button" aria-label="المقطع التالي"><i aria-hidden="true" class="fa-solid fa-chevron-left"></i></button>
           </div>
           <div class="ai-media-tools">
             <span class="ai-slide-index">—</span>
-            <a class="ai-video-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="فتح المقطع في نافذة جديدة">
-              <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i><span>فتح المقطع</span>
-            </a>
-          </div>
-          <button class="gallery-arrow ai-next" type="button" aria-label="المقطع التالي"><i aria-hidden="true" class="fa-solid fa-chevron-left"></i></button>
-          <div class="gallery-controls ai-gallery-controls">
-            <div class="gallery-dots" aria-label="اختيار مقطع"></div>
+            <a class="ai-video-link" href="#" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i><span>فتح المقطع</span></a>
           </div>
         </div>
       </div>
@@ -324,145 +407,216 @@
   </div>
 </section>
 
-
-<section class="section" id="technologies">
-  <div class="container">
-    <div class="tech-achieve-grid reveal">
-
-      <div class="tech-achieve-col">
-        <div class="section-head section-head-sm">
-          <span class="eyebrow">أدواتي</span>
-          <h2>التقنيات والأدوات</h2>
-          <p>الأدوات اليومية التي أستخدمها.</p>
-        </div>
-        <div class="tech-grid">
-          <div class="tech-card"><div class="tech-logo" style="color: #3776AB;"><i aria-hidden="true" class="fa-brands fa-python"></i></div><span class="tech-title">Python</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #F7DF1E;"><i aria-hidden="true" class="fa-brands fa-js"></i></div><span class="tech-title">JavaScript</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #007396;"><i aria-hidden="true" class="fa-brands fa-java"></i></div><span class="tech-title">Java</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #777BB4;"><i aria-hidden="true" class="fa-brands fa-php"></i></div><span class="tech-title">PHP</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #FCC624;"><i aria-hidden="true" class="fa-brands fa-linux"></i></div><span class="tech-title">Linux</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #FFFFFF;"><i aria-hidden="true" class="fa-brands fa-github"></i></div><span class="tech-title">GitHub</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #3DDC84;"><i aria-hidden="true" class="fa-brands fa-android"></i></div><span class="tech-title">Android</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #3B5998;"><i aria-hidden="true" class="fa-solid fa-moon"></i></div><span class="tech-title">Lua</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #FFD21E;"><i aria-hidden="true" class="fa-solid fa-face-smile"></i></div><span class="tech-title">Hugging Face</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #74AA9C;"><i aria-hidden="true" class="fa-solid fa-brain"></i></div><span class="tech-title">OpenAI</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #4479A1;"><i aria-hidden="true" class="fa-solid fa-database"></i></div><span class="tech-title">MySQL</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #F80000;"><i aria-hidden="true" class="fa-solid fa-server"></i></div><span class="tech-title">Oracle APEX</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #FFFFFF;"><i aria-hidden="true" class="fa-solid fa-bolt"></i></div><span class="tech-title">GROK</span></div>
-          <div class="tech-card"><div class="tech-logo" style="color: #8E75B2;"><i aria-hidden="true" class="fa-solid fa-gem"></i></div><span class="tech-title">Gemini</span></div>
-        </div>
-      </div>
-
-      <div class="tech-achieve-col">
-        <div class="section-head section-head-sm">
-          <span class="eyebrow">إنجازاتي</span>
-          <h2>الشارات والشهادات</h2>
-          <p>شهادات مهنية معتمدة.</p>
-        </div>
-        <div class="badges-grid">
-          <div class="badge-card">
-            <div class="badge-icon"><img src="Assets/Images/B1.png" alt="Supply Chain Professional"></div>
-            <h3>Supply Chain Professional</h3>
-          </div>
-          <div class="badge-card">
-            <div class="badge-icon"><img src="Assets/Images/B2.png" alt="Networking Basics"></div>
-            <h3>Networking Basics</h3>
-          </div>
-          <div class="badge-card">
-            <div class="badge-icon"><img src="Assets/Images/B3.png" alt="Introduction to Cybersecurity"></div>
-            <h3>Intro to Cybersecurity</h3>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-<section class="section alt-section resume-section" id="resume">
+<!-- ============ JOURNEY ============ -->
+<section class="section" id="journey">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">عني</span>
-      <h2>السيرة الذاتية</h2>
-      <p>السيرة متوفرة بالعربي والإنجليزي.</p>
-    </div>
-    <div class="resume-layout reveal">
-      <div class="cv-preview" id="cv-preview">
-        <img id="cvImage" src="Assets/Images/cv-ar-preview.png" alt="معاينة السيرة الذاتية" loading="lazy">
-        <div class="cv-preview-tag">معاينة السيرة</div>
+      <div>
+        <span class="kicker"><span class="num">05</span> Journey</span>
+        <h2>الخبرة والاعتمادات</h2>
       </div>
-      <div class="cv-details">
-        <div class="cv-pill"><i aria-hidden="true" class="fa-regular fa-file-pdf"></i><span>السيرة • PDF</span></div>
-        <h3>رياض نايف العتيبي</h3>
-        <p>خريج دبلوم هندسة البرمجيات. أعمل في تطوير المواقع والتصميم والدعم التقني، وأجرب أدوات الذكاء الاصطناعي في البرمجة وصناعة المحتوى.</p>
-        <div class="resume-details">
-          <div><i aria-hidden="true" class="fa-solid fa-graduation-cap"></i><span>دبلوم هندسة البرمجيات</span></div>
-          <div><i aria-hidden="true" class="fa-solid fa-code"></i><span>برمجة وتطوير مواقع</span></div>
-          <div><i aria-hidden="true" class="fa-solid fa-pen-ruler"></i><span>تصميم جرافيك</span></div>
-          <div><i aria-hidden="true" class="fa-solid fa-mobile-screen-button"></i><span>حل مشاكل الجوال والكمبيوتر</span></div>
-          <div><i aria-hidden="true" class="fa-solid fa-headset"></i><span>دعم تقني</span></div>
-          <div><i aria-hidden="true" class="fa-solid fa-wand-magic-sparkles"></i><span>استخدام أدوات AI</span></div>
+      <p>عمل حر موثّق منذ يناير ٢٠٢٢ في برمجة وتطوير المواقع، مع شهادات مهنية في الشبكات والأمن.</p>
+    </div>
+    <div class="journey">
+      <div class="card timeline reveal">
+        <ol>
+          <li class="now">
+            <time>2026 — الآن</time>
+            <h3>منتجات مفتوحة المصدر على GitHub</h3>
+            <p>إطلاق ClaudeMax وRiyadhShop، ومشاريع أنظمة وأمن: Nawat وSmartBase وHisn وRaqib وSentinel وAi-Arena.</p>
+          </li>
+          <li>
+            <time>حاليًا</time>
+            <h3>مؤسس محفظة الولاء</h3>
+            <p>تطوير منصة بطاقات ولاء رقمية للمتاجر على Apple Wallet وGoogle Wallet بنظام اشتراك (SaaS).</p>
+          </li>
+          <li>
+            <time>حاليًا</time>
+            <h3>مالك متجر بصمة انكر</h3>
+            <p>إنشاء المتجر على منصة سلة وإدارته: المنتجات والمخزون والطلبات والشحن، مع فرع في عفيف.</p>
+          </li>
+          <li>
+            <time>2022 — الآن</time>
+            <h3>مطوّر تطبيقات ومواقع — عمل حر</h3>
+            <p>برمجة المواقع والتطبيقات، تصميم الهويات والإعلانات والموشن، والدعم التقني للجوال والكمبيوتر وأجهزة Apple.</p>
+          </li>
+          <li>
+            <time>التعليم</time>
+            <h3>دبلوم هندسة البرمجيات</h3>
+            <p>الأساس الأكاديمي في البرمجة وقواعد البيانات وتطوير الأنظمة.</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="cred-stack">
+        <div class="card cred cred-main reveal">
+          <div class="cred-head">
+            <span class="cred-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></span>
+            <div><h3>وثيقة العمل الحر</h3><small>وزارة الموارد البشرية والتنمية الاجتماعية</small></div>
+          </div>
+          <dl>
+            <dt>المهنة</dt><dd>برمجة وتطوير المواقع الإلكترونية</dd>
+            <dt>الفئة</dt><dd>الخدمات التخصصية</dd>
+            <dt>سارية حتى</dt><dd>ديسمبر ٢٠٢٧</dd>
+            <dt>رمز الوثيقة</dt><dd class="mono">FL-682990307</dd>
+          </dl>
         </div>
-        <div class="resume-actions">
-          <a class="btn" id="cvOpen" href="Assets/CV/Arabic.pdf" target="_blank" rel="noopener">
-            <i aria-hidden="true" class="fa-solid fa-arrow-up-right-from-square"></i><span>فتح PDF</span>
-          </a>
-          <a class="btn ghost" id="cvDownload" href="Assets/CV/Arabic.pdf" download="Riyadh_CV_Arabic.pdf">
-            <i aria-hidden="true" class="fa-solid fa-download"></i><span>تحميل PDF</span>
-          </a>
+        <div class="card cred reveal">
+          <div class="cred-head">
+            <span class="cred-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+            <div><h3>الشارات والشهادات</h3><small>شهادات مهنية معتمدة</small></div>
+          </div>
+          <div class="badges">
+            <div class="badge"><img src="Assets/Images/B3.png" alt="" loading="lazy"><span>Intro to Cybersecurity</span></div>
+            <div class="badge"><img src="Assets/Images/B2.png" alt="" loading="lazy"><span>Networking Basics</span></div>
+            <div class="badge"><img src="Assets/Images/B1.png" alt="" loading="lazy"><span>Supply Chain Professional</span></div>
+          </div>
         </div>
-        <div class="cv-current"><i aria-hidden="true" class="fa-solid fa-language"></i><span>النسخة العربية</span></div>
       </div>
     </div>
   </div>
 </section>
 
-
-<section class="container cta reveal" id="contact">
-  <span class="eyebrow">تواصل معي</span>
-  <h2>عندك مشروع أو تحتاج مساعدة؟</h2>
-  <p>راسلني بتفاصيل طلبك على واتساب، أو اكتب لي من النموذج.</p>
-  <a class="btn" href="https://wa.me/966556840949" target="_blank" rel="noopener noreferrer">
-    <i aria-hidden="true" class="fa-brands fa-whatsapp"></i><span>واتساب: 0556840949</span>
-  </a>
-  <div class="email-contact">
-    <button class="btn ghost" id="toggle-email" type="button" aria-controls="email-panel" aria-expanded="false">
-      <i aria-hidden="true" class="fa-regular fa-envelope"></i><span>إرسال بريد</span>
-    </button>
-    <div class="email-panel" id="email-panel" hidden>
-      <form action="https://formsubmit.co/RiadAlruqi@gmail.com" id="email-form" method="POST">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_subject" value="رسالة من موقع رياض العطاوي">
-        <div class="email-fields">
-          <label><span>الاسم</span><input type="text" name="name" placeholder="اسمك" minlength="2" maxlength="100" autocomplete="name" aria-describedby="name-hint" required><small id="name-hint">حرفان على الأقل</small></label>
-          <label><span>البريد</span><input type="email" name="email" placeholder="name@example.com" maxlength="254" autocomplete="email" inputmode="email" aria-describedby="email-hint" dir="ltr" required><small id="email-hint">مثل name@example.com</small></label>
-          <label><span>الجوال (اختياري)</span><input type="tel" name="phone" placeholder="+9665XXXXXXXX" minlength="7" maxlength="16" pattern="\+?[0-9]{7,15}" autocomplete="tel" inputmode="tel" aria-describedby="phone-hint" dir="ltr"><small id="phone-hint">مثال: +966556840949</small></label>
-          <label><span>الموضوع</span><input type="text" name="subject" placeholder="عن ماذا تريد التواصل؟" maxlength="150" autocomplete="off" required></label>
-          <label class="wide"><span>الرسالة</span><textarea name="message" placeholder="اكتب تفاصيل طلبك" rows="5" maxlength="5000" required></textarea></label>
-        </div>
-        <button class="btn" type="submit"><i aria-hidden="true" class="fa-regular fa-paper-plane"></i><span>إرسال</span></button>
-        <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
-        <p>يرجى ذكر تفاصيل كافية لفهم طلبك.</p>
-      </form>
+<!-- ============ STACK ============ -->
+<section class="section" id="stack">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <span class="kicker"><span class="num">06</span> Toolbox</span>
+        <h2>التقنيات والأدوات</h2>
+      </div>
+      <p>من لغة التجميع إلى الويب: الأدوات التي أبني بها كل يوم.</p>
     </div>
+    <div class="stack">
+      <div class="card stack-group reveal">
+        <h3><i class="fa-solid fa-code" aria-hidden="true"></i>لغات البرمجة</h3>
+        <div class="chips">
+          <span class="chip"><i class="fa-solid fa-microchip" style="--c:#f34b7d" aria-hidden="true"></i>C++</span>
+          <span class="chip"><i class="fa-solid fa-c" style="--c:#A8B9CC" aria-hidden="true"></i>C</span>
+          <span class="chip"><i class="fa-brands fa-rust" style="--c:#dea584" aria-hidden="true"></i>Rust</span>
+          <span class="chip"><i class="fa-solid fa-memory" style="--c:#C8F58A" aria-hidden="true"></i>Assembly</span>
+          <span class="chip"><i class="fa-brands fa-python" style="--c:#4B8BBE" aria-hidden="true"></i>Python</span>
+          <span class="chip"><i class="fa-brands fa-js" style="--c:#F7DF1E" aria-hidden="true"></i>JavaScript</span>
+          <span class="chip"><i class="fa-solid fa-hashtag" style="--c:#9B6BD8" aria-hidden="true"></i>C#</span>
+          <span class="chip"><i class="fa-solid fa-gem" style="--c:#E0115F" aria-hidden="true"></i>Ruby</span>
+          <span class="chip"><i class="fa-brands fa-php" style="--c:#8892BF" aria-hidden="true"></i>PHP</span>
+          <span class="chip"><i class="fa-solid fa-moon" style="--c:#6c7cff" aria-hidden="true"></i>Lua</span>
+          <span class="chip"><i class="fa-brands fa-java" style="--c:#E76F00" aria-hidden="true"></i>Java</span>
+          <span class="chip"><i class="fa-brands fa-html5" style="--c:#E34F26" aria-hidden="true"></i>HTML / CSS</span>
+        </div>
+      </div>
+      <div class="card stack-group reveal">
+        <h3><i class="fa-solid fa-database" aria-hidden="true"></i>قواعد البيانات</h3>
+        <div class="chips">
+          <span class="chip"><i class="fa-solid fa-database" style="--c:#4479A1" aria-hidden="true"></i>MySQL</span>
+          <span class="chip"><i class="fa-solid fa-database" style="--c:#699EEB" aria-hidden="true"></i>PostgreSQL</span>
+          <span class="chip"><i class="fa-solid fa-feather" style="--c:#7FC3E6" aria-hidden="true"></i>SQLite</span>
+          <span class="chip"><i class="fa-solid fa-server" style="--c:#CC2927" aria-hidden="true"></i>SQL Server</span>
+          <span class="chip"><i class="fa-solid fa-server" style="--c:#F80000" aria-hidden="true"></i>Oracle APEX</span>
+          <span class="chip"><i class="fa-solid fa-leaf" style="--c:#47A248" aria-hidden="true"></i>MongoDB</span>
+          <span class="chip"><i class="fa-solid fa-cubes-stacked" style="--c:#DC382D" aria-hidden="true"></i>Redis</span>
+        </div>
+      </div>
+      <div class="card stack-group reveal">
+        <h3><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>الذكاء الاصطناعي</h3>
+        <div class="chips">
+          <span class="chip"><i class="fa-solid fa-asterisk" style="--c:#D97757" aria-hidden="true"></i>Claude Code</span>
+          <span class="chip"><i class="fa-solid fa-brain" style="--c:#74AA9C" aria-hidden="true"></i>OpenAI</span>
+          <span class="chip"><i class="fa-solid fa-face-smile" style="--c:#FFD21E" aria-hidden="true"></i>Hugging Face</span>
+          <span class="chip"><i class="fa-solid fa-gem" style="--c:#8E75B2" aria-hidden="true"></i>Gemini</span>
+          <span class="chip"><i class="fa-solid fa-bolt" style="--c:#FFFFFF" aria-hidden="true"></i>Grok</span>
+          <span class="chip"><i class="fa-solid fa-chart-line" style="--c:#4DABCF" aria-hidden="true"></i>NumPy</span>
+        </div>
+      </div>
+      <div class="card stack-group reveal">
+        <h3><i class="fa-solid fa-toolbox" aria-hidden="true"></i>أدوات ومنصات</h3>
+        <div class="chips">
+          <span class="chip"><i class="fa-brands fa-git-alt" style="--c:#F05032" aria-hidden="true"></i>Git</span>
+          <span class="chip"><i class="fa-brands fa-github" style="--c:#FFFFFF" aria-hidden="true"></i>GitHub Actions</span>
+          <span class="chip"><i class="fa-brands fa-linux" style="--c:#FCC624" aria-hidden="true"></i>Linux</span>
+          <span class="chip"><i class="fa-brands fa-android" style="--c:#3DDC84" aria-hidden="true"></i>Android</span>
+          <span class="chip"><i class="fa-brands fa-apple" style="--c:#FFFFFF" aria-hidden="true"></i>Apple</span>
+          <span class="chip"><i class="fa-solid fa-store" style="--c:#C8F58A" aria-hidden="true"></i>سلة</span>
+          <span class="chip"><i class="fa-brands fa-stripe-s" style="--c:#635BFF" aria-hidden="true"></i>Stripe</span>
+          <span class="chip"><i class="fa-solid fa-gears" style="--c:#064F8C" aria-hidden="true"></i>CMake</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESUME ============ -->
+<section class="section" id="resume">
+  <div class="container">
+    <div class="card resume reveal">
+      <div class="cv-preview">
+        <img id="cvImage" src="Assets/Images/cv-ar-preview.png" alt="معاينة السيرة الذاتية" loading="lazy">
+      </div>
+      <div class="cv-details">
+        <span class="pill"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i>السيرة الذاتية • PDF</span>
+        <h3>رياض نايف العتيبي</h3>
+        <p>مطوّر تطبيقات ومواقع ومصمم هويات، خريج دبلوم هندسة البرمجيات. أبني المتاجر والمنتجات الرقمية والأدوات مفتوحة المصدر، وأوظّف الذكاء الاصطناعي في التطوير والتصميم والأتمتة.</p>
+        <div class="resume-points">
+          <div><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>دبلوم هندسة البرمجيات</span></div>
+          <div><i class="fa-solid fa-id-badge" aria-hidden="true"></i><span>ممارس حر موثّق منذ ٢٠٢٢</span></div>
+          <div><i class="fa-solid fa-code" aria-hidden="true"></i><span>مواقع ومتاجر وتطبيقات</span></div>
+          <div><i class="fa-solid fa-pen-ruler" aria-hidden="true"></i><span>هويات وإعلانات وموشن</span></div>
+          <div><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span>أدوات أمن وامتثال</span></div>
+          <div><i class="fa-solid fa-headset" aria-hidden="true"></i><span>دعم تقني شامل</span></div>
+        </div>
+        <div class="resume-actions">
+          <a class="btn btn-primary" id="cvOpen" href="Assets/CV/Arabic.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>فتح PDF</span></a>
+          <a class="btn btn-ghost" id="cvDownload" href="Assets/CV/Arabic.pdf" download="Riyadh_CV_Arabic.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i><span>تحميل</span></a>
+        </div>
+        <div class="cv-switch" role="group" aria-label="لغة السيرة">
+          <button type="button" data-cv="ar" aria-pressed="true">العربية</button>
+          <button type="button" data-cv="en" aria-pressed="false" lang="en">English</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="container contact reveal" id="contact">
+  <span class="kicker">Let's build</span>
+  <h2>عندك فكرة أو مشروع؟<br><span class="accent">خلّنا نبنيه سوا.</span></h2>
+  <p>راسلني بتفاصيل طلبك على واتساب، أو اكتب لي من النموذج وأرد عليك في أقرب وقت.</p>
+  <div class="contact-actions">
+    <a class="btn btn-primary" href="https://wa.me/966556840949" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>واتساب <span class="ltr">0556840949</span></span></a>
+    <button class="btn btn-ghost" id="toggle-email" type="button" aria-controls="email-panel" aria-expanded="false"><i class="fa-regular fa-envelope" aria-hidden="true"></i><span>إرسال بريد</span></button>
+    <a class="btn btn-ghost" href="https://www.linkedin.com/in/RiyadhAlotaibi/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span></a>
+  </div>
+  <div class="email-panel" id="email-panel" hidden>
+    <form action="https://formsubmit.co/RiadAlruqi@gmail.com" id="email-form" method="POST" novalidate>
+      <input type="hidden" name="_captcha" value="false">
+      <div class="email-fields">
+        <label><span>الاسم</span><input type="text" name="name" placeholder="اسمك" minlength="2" maxlength="100" autocomplete="name" required></label>
+        <label><span>البريد</span><input type="email" name="email" placeholder="name@example.com" maxlength="254" autocomplete="email" inputmode="email" dir="ltr" required></label>
+        <label><span>الجوال (اختياري)</span><input type="tel" name="phone" placeholder="+9665XXXXXXXX" maxlength="16" autocomplete="tel" inputmode="tel" dir="ltr"><small>مثال: ‎+966556840949</small></label>
+        <label><span>الموضوع</span><input type="text" name="subject" placeholder="عن ماذا تريد التواصل؟" maxlength="150" autocomplete="off" required></label>
+        <label class="wide"><span>الرسالة</span><textarea name="message" placeholder="اكتب تفاصيل طلبك" rows="5" maxlength="5000" required></textarea></label>
+      </div>
+      <button class="btn btn-primary" type="submit"><i class="fa-regular fa-paper-plane" aria-hidden="true"></i><span>إرسال</span></button>
+      <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+      <p>يرجى ذكر تفاصيل كافية لفهم طلبك.</p>
+    </form>
   </div>
 </section>
 
 </main>
 
-
 <footer class="footer">
   <div class="container">
-    <span>© 2026 رياض العطاوي — جميع الحقوق محفوظة</span>
-    <a class="footer-contact" href="https://wa.me/966556840949" target="_blank" rel="noopener noreferrer"><i aria-hidden="true" class="fa-brands fa-whatsapp"></i> 0556840949</a>
-    <a href="#home" aria-label="العودة إلى الأعلى">↑</a>
-    <a class="footer-linkedin" href="https://www.linkedin.com/in/RiyadhAlotaibi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn @RiyadhAlotaibi"><i aria-hidden="true" class="fa-brands fa-linkedin"></i></a>
-    <a class="footer-github" href="https://github.com/RiyadhAlotaibi/" target="_blank" rel="noopener noreferrer" aria-label="GitHub @RiyadhAlotaibi"><i aria-hidden="true" class="fa-brands fa-github"></i></a>
-
+    <div class="footer-brand"><img src="Assets/Images/logo.png" alt="" width="30" height="30"><span>© 2026 رياض العطاوي — جميع الحقوق محفوظة</span></div>
+    <div class="footer-links">
+      <a class="icon-btn" href="https://wa.me/966556840949" target="_blank" rel="noopener noreferrer" aria-label="واتساب"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+      <a class="icon-btn" href="https://github.com/RiyadhAlotaibi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/RiyadhAlotaibi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+      <a class="icon-btn" href="#home" aria-label="العودة إلى الأعلى"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+    </div>
   </div>
 </footer>
-
 
 <dialog class="modal" id="galleryModal" aria-labelledby="modalCaption">
   <div class="modal-panel">
@@ -472,12 +626,10 @@
   </div>
 </dialog>
 
-
 <template id="ui-copy">
   <span data-copy="navOpen">فتح القائمة</span>
   <span data-copy="navClose">إغلاق القائمة</span>
-  <span data-copy="githubRepo">عرض المشروع</span>
-  <span data-copy="githubEmpty">لا توجد مشاريع عامة متاحة حاليًا.</span>
+  <span data-copy="waPrefix">السلام عليكم، أبغى أستفسر عن</span>
   <span data-copy="aiWork">عرض المقطع {n}</span>
   <span data-copy="aiPlayerTitle">المقطع {n}</span>
   <span data-copy="aiLoading">جارٍ تحميل المقطع…</span>
@@ -485,11 +637,11 @@
   <span data-copy="aiEmpty">المقاطع قادمة قريبًا.</span>
   <span data-copy="emailSubject">رسالة من موقع رياض العطاوي</span>
   <span data-copy="emailSending">جارٍ الإرسال…</span>
-  <span data-copy="emailSuccess">تم استلام طلب الإرسال. شكرًا لتواصلك.</span>
+  <span data-copy="emailSuccess">تم استلام رسالتك. شكرًا لتواصلك.</span>
   <span data-copy="emailError">ما تم الإرسال. جرّب مرة ثانية أو راسلني على واتساب.</span>
   <span data-copy="emailLocal">الإرسال غير متاح في هذه المعاينة المحلية. يمكنك التواصل معي عبر واتساب.</span>
   <span data-copy="invalidName">اكتب اسمًا من حرفين على الأقل.</span>
-  <span data-copy="invalidPhone">أدخل رقم هاتف صحيحًا، مثل +966556840949.</span>
+  <span data-copy="invalidPhone">أدخل رقم هاتف صحيحًا، مثل ‎+966556840949.</span>
   <span data-copy="invalidEmail">تحقق من عنوان البريد، مثل name@example.com.</span>
 </template>
 
